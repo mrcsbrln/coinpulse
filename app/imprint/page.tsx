@@ -6,8 +6,8 @@ const page = () => {
       <div className="content">
         <h1 className="text-xl font-bold">Imprint</h1>
         <p>Marcus Hartmann</p>
-        <p>Liegnitzer Str. 16</p>
-        <p>10999 Berlin</p>
+        <p>Chodowieckistr. 25</p>
+        <p>10405 Berlin</p>
         <Link href="mailto:info@marcus-hartmann.net">
           info@marcus-hartmann.net
         </Link>
